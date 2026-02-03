@@ -1,0 +1,308 @@
+2025-07-18 10:23:32,473 - INFO - No cookies.json found. A fresh login will be required.
+2025-07-18 10:23:32,474 - INFO - Attempting to log in to LinkedIn...
+2025-07-18 10:24:01,930 - INFO - Successfully logged in to LinkedIn.
+2025-07-18 10:24:02,170 - INFO - Cookies saved to cookies.json.
+2025-07-18 10:24:02,269 - INFO - Loaded 2 URLs from linkedin_urls.csv
+2025-07-18 10:24:02,270 - INFO - Scraping profile 1/2: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 10:24:02,270 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 10:24:25,951 - INFO - Scrolled to bottom of the page.
+2025-07-18 10:24:30,961 - INFO - No 'About' section to expand or already expanded.
+2025-07-18 10:24:35,976 - WARNING - Name not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 10:24:39,036 - WARNING - Headline not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 10:24:42,044 - WARNING - Location not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 10:24:49,796 - WARNING - Contact details pop-up not found or details within not scraped for https://www.linkedin.com/in/nihar-ranjan-a195a818a/.
+2025-07-18 10:24:58,655 - INFO - About section not found or not loaded for https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 10:25:07,407 - INFO - Scraping profile 2/2: https://www.linkedin.com/in/herbet/
+2025-07-18 10:25:07,407 - INFO - Navigating to https://www.linkedin.com/in/herbet/
+2025-07-18 10:25:26,260 - INFO - Scrolled to bottom of the page.
+2025-07-18 10:25:31,265 - INFO - No 'About' section to expand or already expanded.
+2025-07-18 10:25:36,280 - WARNING - Name not found for https://www.linkedin.com/in/herbet/
+2025-07-18 10:25:39,285 - WARNING - Headline not found for https://www.linkedin.com/in/herbet/
+2025-07-18 10:25:42,290 - WARNING - Location not found for https://www.linkedin.com/in/herbet/
+2025-07-18 10:25:51,467 - WARNING - Contact details pop-up not found or details within not scraped for https://www.linkedin.com/in/herbet/.
+2025-07-18 10:25:59,627 - INFO - About section not found or not loaded for https://www.linkedin.com/in/herbet/
+2025-07-18 10:26:08,313 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2025-07-18 10:26:10,023 - INFO - Browser closed.
+2025-07-18 11:02:04,316 - INFO - Cookies loaded successfully into browser context.
+2025-07-18 11:02:14,674 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2025-07-18 11:02:14,834 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2025-07-18 11:02:14,834 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:02:14,834 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:02:35,323 - INFO - Scrolled to bottom of the page.
+2025-07-18 11:02:40,336 - INFO - No 'About' section to expand or already expanded.
+2025-07-18 11:02:48,293 - WARNING - Contact details pop-up not found or details within not scraped for https://www.linkedin.com/in/nihar-ranjan-a195a818a/.
+2025-07-18 11:02:55,925 - INFO - About section not found or not loaded for https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:03:02,314 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2025-07-18 11:03:03,180 - INFO - Browser closed.
+2025-07-18 11:10:41,485 - INFO - Cookies loaded successfully into browser context.
+2025-07-18 11:10:57,577 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2025-07-18 11:10:57,617 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2025-07-18 11:10:57,619 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:10:57,619 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:11:20,269 - INFO - Scrolled to bottom of the page.
+2025-07-18 11:11:25,287 - INFO - No 'About' section to expand or already expanded.
+2025-07-18 11:11:25,376 - INFO - Clicking 'Contact info' button for https://www.linkedin.com/in/nihar-ranjan-a195a818a/...
+2025-07-18 11:11:29,167 - INFO - Contact info modal appeared.
+2025-07-18 11:11:29,175 - INFO - Phone section not found or not visible in contact info modal.
+2025-07-18 11:11:29,182 - INFO - Email section not found or not visible in contact info modal.
+2025-07-18 11:11:32,020 - INFO - Closed contact info modal.
+2025-07-18 11:11:37,027 - INFO - About section not found or not loaded for https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:11:42,747 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2025-07-18 11:11:44,289 - INFO - Browser closed.
+2025-07-18 11:28:48,478 - INFO - Cookies loaded successfully into browser context.
+2025-07-18 11:28:58,634 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2025-07-18 11:28:58,905 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2025-07-18 11:28:58,905 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:28:58,905 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:31:07,179 - INFO - Cookies loaded successfully into browser context.
+2025-07-18 11:31:16,573 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2025-07-18 11:31:16,617 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2025-07-18 11:31:16,618 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:31:16,618 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:31:37,256 - INFO - Scrolled to bottom of the page.
+2025-07-18 11:31:42,275 - WARNING - Name not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using h1.inline.t-24...
+2025-07-18 11:31:42,304 - INFO - Clicking 'Contact info' button for https://www.linkedin.com/in/nihar-ranjan-a195a818a/...
+2025-07-18 11:31:44,922 - INFO - Contact info modal appeared.
+2025-07-18 11:31:44,931 - INFO - Phone section not found or not visible in contact info modal.
+2025-07-18 11:31:44,938 - INFO - Email section not found or not visible in contact info modal.
+2025-07-18 11:31:49,175 - INFO - Closed contact info modal.
+2025-07-18 11:31:58,395 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2025-07-18 11:31:59,053 - INFO - Browser closed.
+2025-07-18 11:37:49,554 - INFO - Cookies loaded successfully into browser context.
+2025-07-18 11:37:59,232 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2025-07-18 11:37:59,262 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2025-07-18 11:37:59,263 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:37:59,263 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 11:38:21,958 - INFO - Scrolled to bottom of the page.
+2025-07-18 11:38:26,984 - WARNING - Name not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using h1.inline.t-24...
+2025-07-18 11:38:27,033 - INFO - Clicking 'Contact info' button for https://www.linkedin.com/in/nihar-ranjan-a195a818a/...
+2025-07-18 11:38:30,822 - INFO - Contact info modal appeared.
+2025-07-18 11:38:30,834 - INFO - Phone section not found or not visible in contact info modal.
+2025-07-18 11:38:30,845 - INFO - Email section not found or not visible in contact info modal.
+2025-07-18 11:38:33,606 - INFO - Closed contact info modal.
+2025-07-18 11:38:43,060 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2025-07-18 11:38:43,977 - INFO - Browser closed.
+2025-07-18 12:04:59,720 - INFO - Cookies loaded successfully into browser context.
+2025-07-18 12:05:12,311 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2025-07-18 12:05:12,357 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2025-07-18 12:05:12,357 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 12:05:12,358 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 12:05:39,001 - INFO - Scrolled to bottom of the page.
+2025-07-18 12:05:44,063 - WARNING - Name not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using h1.inline.t-24...
+2025-07-18 12:05:44,088 - INFO - Clicking 'Contact info' button for https://www.linkedin.com/in/nihar-ranjan-a195a818a/...
+2025-07-18 12:05:47,131 - INFO - Contact info modal appeared.
+2025-07-18 12:05:47,140 - INFO - Phone section not found or not visible in contact info modal.
+2025-07-18 12:05:47,151 - INFO - Email section not found or not visible in contact info modal.
+2025-07-18 12:05:50,210 - INFO - Closed contact info modal.
+2025-07-18 12:05:50,224 - INFO - Found 0 experience sections.
+2025-07-18 12:05:58,725 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2025-07-18 12:05:59,289 - INFO - Browser closed.
+2025-07-18 12:14:51,686 - INFO - Cookies loaded successfully into browser context.
+2025-07-18 12:15:02,515 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2025-07-18 12:15:02,552 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2025-07-18 12:15:02,552 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 12:15:02,552 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2025-07-18 12:15:26,060 - INFO - Scrolled to bottom of the page.
+2025-07-18 12:15:31,084 - WARNING - Name not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using h1.inline.t-24...
+2025-07-18 12:15:31,130 - INFO - Clicking 'Contact info' button for https://www.linkedin.com/in/nihar-ranjan-a195a818a/...
+2025-07-18 12:15:33,817 - INFO - Contact info modal appeared.
+2025-07-18 12:15:33,825 - INFO - Phone section not found or not visible in contact info modal.
+2025-07-18 12:15:33,833 - INFO - Email section not found or not visible in contact info modal.
+2025-07-18 12:15:37,876 - INFO - Closed contact info modal.
+2025-07-18 12:15:52,881 - WARNING - Error in Experience section processing: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section[data-section='experience']") to be visible
+
+2025-07-18 12:16:01,782 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2025-07-18 12:16:02,671 - INFO - Browser closed.
+2026-01-09 09:53:06,335 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 09:53:15,459 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2026-01-09 09:53:15,583 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2026-01-09 09:53:15,583 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 09:53:15,584 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 09:53:24,352 - INFO - Scrolled to bottom of the page.
+2026-01-09 09:53:29,391 - WARNING - Name not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using h1.inline.t-24...
+2026-01-09 09:53:34,397 - WARNING - Headline not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using div.text-body-medium.break-words
+2026-01-09 09:53:39,402 - WARNING - Location not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using span.text-body-small...
+2026-01-09 09:53:39,416 - INFO - No 'Contact info' button visible for https://www.linkedin.com/in/nihar-ranjan-a195a818a/.
+2026-01-09 09:53:54,439 - WARNING - Error in Experience section processing: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section[data-section='experience']") to be visible
+
+2026-01-09 09:54:04,033 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 09:54:06,673 - INFO - Browser closed.
+2026-01-09 10:02:17,377 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 10:02:26,551 - INFO - Cookies loaded and driver navigated to LinkedIn feed.
+2026-01-09 10:02:26,656 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2026-01-09 10:02:26,656 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:02:26,656 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:02:35,993 - INFO - Scrolled to bottom of the page.
+2026-01-09 10:02:41,023 - WARNING - Name not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using h1.inline.t-24...
+2026-01-09 10:02:46,030 - WARNING - Headline not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using div.text-body-medium.break-words
+2026-01-09 10:02:51,037 - WARNING - Location not found for https://www.linkedin.com/in/nihar-ranjan-a195a818a/ using span.text-body-small...
+2026-01-09 10:02:51,056 - INFO - No 'Contact info' button visible for https://www.linkedin.com/in/nihar-ranjan-a195a818a/.
+2026-01-09 10:03:06,059 - WARNING - Error in Experience section processing: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section[data-section='experience']") to be visible
+
+2026-01-09 10:03:15,797 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 10:03:16,642 - INFO - Browser closed.
+2026-01-09 10:17:10,562 - INFO - Cookies loaded successfully.
+2026-01-09 10:17:19,864 - INFO - Cookies loaded and navigated to LinkedIn feed.
+2026-01-09 10:17:19,953 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2026-01-09 10:17:19,954 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:20:21,665 - INFO - Cookies loaded successfully.
+2026-01-09 10:20:30,312 - INFO - Cookies loaded and navigated to LinkedIn feed.
+2026-01-09 10:20:30,432 - INFO - Loaded 1 URLs from linkedin_urls.csv
+2026-01-09 10:20:30,432 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:22:06,643 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 10:22:15,369 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:22:15,369 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:22:23,168 - INFO - Scrolled to bottom.
+2026-01-09 10:22:38,245 - WARNING - Experience not found: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section:has-text('Experience')") to be visible
+
+2026-01-09 10:22:44,844 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 10:28:12,496 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 10:28:21,365 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:28:21,366 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:28:29,156 - INFO - Scrolled to bottom.
+2026-01-09 10:28:44,242 - WARNING - Experience not found: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section:has-text('Experience')") to be visible
+
+2026-01-09 10:28:51,691 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 10:29:01,789 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 10:29:11,879 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:29:11,881 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:29:20,463 - INFO - Scrolled to bottom.
+2026-01-09 10:29:35,529 - WARNING - Experience not found: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section:has-text('Experience')") to be visible
+
+2026-01-09 10:29:44,857 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 10:36:46,642 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 10:36:56,202 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:36:56,205 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:37:01,999 - INFO - Scrolled to bottom.
+2026-01-09 10:37:17,159 - WARNING - Experience not found: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section:has-text('Experience')") to be visible
+
+2026-01-09 10:37:23,189 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 10:39:44,889 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 10:39:54,698 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:39:54,699 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:40:02,430 - INFO - Scrolled to bottom.
+2026-01-09 10:40:13,839 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 10:44:35,783 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 10:44:46,018 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:44:46,019 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 10:44:55,376 - INFO - Scrolled to bottom.
+2026-01-09 10:45:04,545 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 11:23:40,120 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 11:23:50,305 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-09 11:23:50,385 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:23:50,386 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:23:59,746 - INFO - Scrolled to bottom.
+2026-01-09 11:24:07,734 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 11:24:07,748 - INFO - Cookies refreshed and saved at end of run.
+2026-01-09 11:24:20,910 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 11:24:25,880 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-09 11:24:25,929 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:24:25,929 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:24:34,040 - INFO - Scrolled to bottom.
+2026-01-09 11:24:37,498 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-01-09 11:24:45,876 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 11:24:50,697 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-09 11:24:50,759 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:24:50,760 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:24:59,862 - INFO - Scrolled to bottom.
+2026-01-09 11:25:11,247 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 11:25:11,259 - INFO - Cookies refreshed and saved at end of run.
+2026-01-09 11:37:23,622 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 11:37:29,075 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-09 11:37:29,194 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:37:29,196 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:37:42,901 - INFO - Scrolled to bottom.
+2026-01-09 11:37:54,624 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 11:37:54,640 - INFO - Cookies refreshed and saved at end of run.
+2026-01-09 11:51:26,412 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 11:51:32,494 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-09 11:51:32,531 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:51:32,532 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 11:51:41,671 - INFO - Scrolled to bottom.
+2026-01-09 11:51:49,262 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 11:51:49,303 - INFO - Cookies refreshed and saved at end of run.
+2026-01-09 11:51:50,156 - INFO - Browser closed.
+2026-01-09 12:29:25,053 - INFO - Cookies loaded successfully into browser context.
+2026-01-09 12:29:31,199 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-09 12:29:31,244 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 12:29:31,244 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-09 12:29:40,337 - INFO - Scrolled to bottom.
+2026-01-09 12:29:55,425 - WARNING - Experience not found: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("section:has-text('Experience')") to be visible
+
+2026-01-09 12:30:05,349 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-09 12:30:05,367 - INFO - Cookies refreshed and saved at end of run.
+2026-01-09 12:30:06,446 - INFO - Browser closed.
+2026-01-15 13:17:50,514 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:17:54,973 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:17:55,048 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:17:55,049 - INFO - Navigating to https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:18:05,743 - INFO - Scrolled to bottom.
+2026-01-15 13:18:14,119 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:18:14,130 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:18:15,806 - INFO - Browser closed.
+2026-01-15 13:21:35,043 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:21:39,498 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:21:39,540 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:21:47,406 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:21:47,425 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:21:48,282 - INFO - Browser closed.
+2026-01-15 13:22:05,432 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:22:10,834 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:22:10,862 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:22:20,124 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:22:20,175 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:22:21,220 - INFO - Browser closed.
+2026-01-15 13:24:31,894 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:24:37,551 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:24:37,616 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:24:49,923 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:24:49,944 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:24:50,920 - INFO - Browser closed.
+2026-01-15 13:26:41,833 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:26:47,272 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:26:47,340 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:26:57,628 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:26:57,643 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:26:58,441 - INFO - Browser closed.
+2026-01-15 13:27:11,863 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:27:17,084 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:27:17,090 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:27:24,153 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:27:24,166 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:27:24,785 - INFO - Browser closed.
+2026-01-15 13:45:02,193 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:45:07,034 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:45:07,214 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:45:19,639 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:45:19,708 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:45:20,549 - INFO - Browser closed.
+2026-01-15 13:45:39,293 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:45:44,724 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:45:44,733 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:45:52,081 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:45:52,094 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:45:52,673 - INFO - Browser closed.
+2026-01-15 13:56:55,705 - INFO - Cookies loaded successfully into browser context.
+2026-01-15 13:57:04,393 - INFO - ✅ Cookies are valid. Session active, skipping login.
+2026-01-15 13:57:04,440 - INFO - Scraping profile 1/1: https://www.linkedin.com/in/nihar-ranjan-a195a818a/
+2026-01-15 13:57:13,307 - INFO - Scraping complete. Data saved to output/linkedin_scraped_data.json
+2026-01-15 13:57:13,327 - INFO - Cookies refreshed and saved at end of run.
+2026-01-15 13:57:14,074 - INFO - Browser closed.
